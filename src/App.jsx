@@ -1,4 +1,5 @@
 import { ResponsiveBar } from "@nivo/bar";
+import Login from "./components/Login";
 
 function App() {
   return (
