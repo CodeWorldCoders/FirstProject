@@ -5,6 +5,7 @@ function App() {
     <div>
       <div>Hello World</div>
       <div>Code the World</div>
+      <div>New div added</div>
     </div>
   );
 }
